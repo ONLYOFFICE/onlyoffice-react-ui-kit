@@ -29,6 +29,7 @@
   "scripts": {
     "clean": "rimraf dist",
     "build": "npm run clean && rollup -c",
+    "prepare": "npm run build",
     "storybook": "npm --prefix .storybook run storybook",
     "build-storybook": "npm --prefix .storybook run build-storybook"
   },
