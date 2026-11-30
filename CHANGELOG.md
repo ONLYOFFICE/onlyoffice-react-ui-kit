@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.42.0
+
+- advent-announce: optional close button (`closable`, `onClose`); a closed announcement stays hidden until the next campaign
+- `dist` is built on install from git (`prepare`) and no longer committed; Storybook moved to `.storybook/`, so installs fetch only the build tools
+
 ## 1.41.0
 
 - advent-announce: Black Friday
