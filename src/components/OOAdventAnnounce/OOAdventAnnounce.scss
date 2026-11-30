@@ -15,8 +15,14 @@
  */
 
 .oo-advent-announce {
+  position: relative;
+
   &.oo-advent-announce--active {
     overflow: hidden;
+
+    .oo-advent-announce-close {
+      display: none;
+    }
 
     .oo-advent-announce-wrapper {
       @media screen and (max-width: 1024px) {
@@ -236,5 +242,48 @@
 
   @media screen and (max-width: 1024px) {
     display: block;
+  }
+}
+
+// The text is centred and up to 974px wide: keep it clear of the button on both sides.
+.oo-advent-announce--closable .oo-advent-announce-text {
+  padding-inline: 48px;
+}
+
+// Only with `closable`. At the line's end edge, which inherits the page's direction.
+.oo-advent-announce-close {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  // Round and dark, so it reads over whatever artwork the campaign puts at the edge.
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  opacity: 0.85;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: opacity 0.2s, background-color 0.2s;
+
+  &:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+
+  &:focus-visible {
+    opacity: 1;
+    outline: 2px solid #ffffff;
+    outline-offset: -2px;
+  }
+
+  @media screen and (max-width: 592px) {
+    inset-inline-end: 8px;
   }
 }
