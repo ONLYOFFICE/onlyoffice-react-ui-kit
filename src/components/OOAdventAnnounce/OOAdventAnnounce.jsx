@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useLayoutEffect, useState } from "react";
 import parse from "html-react-parser";
 import clsx from "clsx";
 import locales from "./locales/index.jsx";
@@ -40,8 +40,13 @@ const isClosed = () => {
 };
 
 // Runs while server-rendered HTML is parsed, so a closed announcement is never
-// painted; the effect below covers pages rendered in the browser.
+// painted; the layout effect below covers pages rendered in the browser.
 const HIDE_IF_CLOSED = `try{if(localStorage.getItem("${STORAGE_KEY}")==="${CAMPAIGN}")document.currentScript.parentNode.style.display="none"}catch(e){}`;
+
+// Before the browser paints, so a closed announcement rendered on the client never
+// shows for a frame; on the server, where layout effects do not run, a plain effect.
+const useBeforePaint =
+  typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 const OOAdventAnnounce = ({ locale, theme, closable = false, onClose }) => {
   const t = (key) =>
@@ -53,7 +58,7 @@ const OOAdventAnnounce = ({ locale, theme, closable = false, onClose }) => {
 
   const [closed, setClosed] = useState(false);
 
-  useEffect(() => {
+  useBeforePaint(() => {
     if (closable && isClosed()) setClosed(true);
   }, [closable]);
 
