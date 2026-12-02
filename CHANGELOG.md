@@ -2,7 +2,9 @@
 
 ## 1.42.0
 
-- advent-announce: optional close button (`closable`, `onClose`); a closed announcement stays hidden until the next campaign
+- advent-announce
+  - Back to 'Meet ONLYOFFICE Docs 10.0' after 'Black Friday'
+  - optional close button (`closable`, `onClose`); a closed announcement stays hidden until the next campaign
 - `dist` is built on install from git (`prepare`) and no longer committed; Storybook moved to `.storybook/`, so installs fetch only the build tools
 
 ## 1.41.0
