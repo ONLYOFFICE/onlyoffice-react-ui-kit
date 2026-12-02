@@ -35,6 +35,10 @@ const config = {
 
     config.resolve.alias = {
       ...config.resolve.alias,
+      // One React for Storybook and the stories: npm also installs react at the kit's
+      // root as html-react-parser's peer, and two copies break hooks.
+      react: path.join(own, "react"),
+      "react-dom": path.join(own, "react-dom"),
       "next/router": "next-router-mock",
     };
 
