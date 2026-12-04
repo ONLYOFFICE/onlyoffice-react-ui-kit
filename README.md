@@ -39,6 +39,8 @@ function MyApp() {
 | Name | Description | Type | Default |
 | ------------- | ------------- | ------------- | ------------- |
 | `locale` | Locale that should be used. Supported values: `"en"`, `"fr"`, `"de"`, `"es"`, `"pt"`, `"pt-br"`, `"it"`, `"cs"`, `"ja"`, `"zh"`, `"zh-hans"`, `"el"`, `"hi"`, `"ar"`, `"sr"`, `"hy"`, `"ru"`, `"nl"`. | `string` | `"en"` |
+| `closable` | Shows a close button. A closed announcement stays hidden (in `localStorage`) until its English text changes, i.e. the next campaign. Server-rendered pages never paint a closed one. | `boolean` | `false` |
+| `onClose` | Called after the visitor closes it. | `function` | — |
 
 ### OOHeader
 

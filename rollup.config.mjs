@@ -60,7 +60,8 @@ export default components.map((component) => ({
     copy({
       targets: [
         {
-          src: `src/components/${component.name.toLowerCase()}/images/*`,
+          // The folder's own case: Linux file systems are case-sensitive.
+          src: `src/components/${component.name}/images/*`,
           dest: `dist/${component.name}/images`,
         },
       ],

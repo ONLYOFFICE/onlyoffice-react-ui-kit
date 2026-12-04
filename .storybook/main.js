@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+const path = require("path");
+
 /** @type { import('@storybook/react-webpack5').StorybookConfig } */
 const config = {
   stories: ["../src/**/*.mdx", "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"],
@@ -22,8 +24,21 @@ const config = {
     options: {},
   },
   webpackFinal: async (config) => {
+    // Storybook and React are installed in .storybook/, not at the kit's root, so the
+    // stories in ../src resolve them from here too.
+    const own = path.join(__dirname, "node_modules");
+    config.resolve.modules = [...(config.resolve.modules ?? ["node_modules"]), own];
+    config.resolveLoader = {
+      ...config.resolveLoader,
+      modules: [...(config.resolveLoader?.modules ?? ["node_modules"]), own],
+    };
+
     config.resolve.alias = {
       ...config.resolve.alias,
+      // One React for Storybook and the stories: npm also installs react at the kit's
+      // root as html-react-parser's peer, and two copies break hooks.
+      react: path.join(own, "react"),
+      "react-dom": path.join(own, "react-dom"),
       "next/router": "next-router-mock",
     };
 

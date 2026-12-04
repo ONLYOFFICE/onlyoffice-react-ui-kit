@@ -52,7 +52,10 @@ export default {
         "dark",
       ],
       control: { type: "select" },
-    }
+    },
+    closable: {
+      control: { type: "boolean" },
+    },
   },
 };
 
@@ -61,5 +64,14 @@ const Template = (args) => <OOAdventAnnounce {...args} />;
 export const Default = Template.bind({});
 Default.args = {
   locale: "en",
-  theme: "white"
+  theme: "white",
+  closable: false,
+};
+
+// Clear localStorage["oo-advent-announce-closed"] to see it again after closing.
+export const Closable = Template.bind({});
+Closable.args = {
+  locale: "en",
+  theme: "white",
+  closable: true,
 };
