@@ -24,11 +24,15 @@
     border-top: 1px solid #3a3c49cc;
 
     .oo-footer-link {
-      color: #acadd4;
+      color: #bcbeca;
 
       &:hover {
         color: #ffffff;
       }
+    }
+
+    .oo-footer-copyright-block {
+      color: #a6a8b8;
     }
   }
 }
@@ -61,7 +65,7 @@
   color: #585a6d;
 
   &.oo-footer-apps--theme-dark {
-    color: #bcbeca;
+    color: #e7e8ee;
   }
   @media screen and (max-width: 600px) {
     margin-bottom: 8px;
@@ -118,8 +122,8 @@
   transition: background-color 0.2s;
   text-decoration: none;
   &.oo-footer-apps-item--theme-dark {
-    background-color: #21222b;
-    color: #f3f4f7;
+    background-color: #3a3c4980;
+    color: #ffffff;
     &:hover {
       background-color: #3a3c49cc;
     }
@@ -300,11 +304,12 @@
     }
 
     &.oo-footer-link--theme-dark {
-      background-color: #21222b;
-      color: #f3f4f7;
+      background-color: #3a3c4980;
+      color: #bcbeca;
 
       &:hover {
         background-color: #3a3c49cc;
+        color: #bcbeca;
       }
     }
   }

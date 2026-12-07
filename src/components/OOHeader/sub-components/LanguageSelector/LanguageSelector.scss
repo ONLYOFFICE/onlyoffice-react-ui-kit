@@ -32,21 +32,21 @@
 
   &.oo-language-selector-btn--theme-dark {
     .oo-language-selector-icon-stroke {
-      stroke: #ccdbfb;
+      stroke: #bcbeca;
     }
 
     .oo-language-selector-icon-fill {
-      fill: #ccdbfb;
+      fill: #bcbeca;
     }
 
     &:hover,
     &.oo-language-selector-btn--open {
       .oo-language-selector-icon-stroke {
-        stroke: #ccdbfb;
+        stroke: #ffffff;
       }
 
       .oo-language-selector-icon-fill {
-        fill: #ccdbfb;
+        fill: #ffffff;
       }
     }
   }

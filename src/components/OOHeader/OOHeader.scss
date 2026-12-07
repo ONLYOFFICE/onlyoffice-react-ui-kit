@@ -671,10 +671,16 @@
   }
 
   &.oo-header-btn--theme-dark {
-    color: #ccdbfb;
+    color: #bcbeca;
 
     span {
-      background-color: #ccdbfb;
+      background-color: #585a6d;
+    }
+
+    @media screen and (min-width: 593px) {
+      &:hover {
+        color: #ffffff;
+      }
     }
 
     @media screen and (max-width: 592px) {
@@ -755,12 +761,12 @@
 
   &.oo-header-search-btn--theme-dark {
     svg path {
-      fill: #ccdbfb;
+      fill: #bcbeca;
     }
 
     &:hover {
       svg path {
-        fill: #ccdbfb;
+        fill: #ffffff;
       }
     }
   }

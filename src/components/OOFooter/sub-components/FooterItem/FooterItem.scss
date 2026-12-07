@@ -24,16 +24,15 @@
 
   &.oo-footer-item--theme-dark {
     @media screen and (max-width: 600px) {
-      border-bottom: 1px solid #44437e;
+      border-bottom: 1px solid #3a3c49cc;
     }
 
     .oo-footer-item-heading {
-      color: #f0f0ff;
+      color: #e7e8ee;
 
       @media screen and (max-width: 600px) {
-        color: #acadd4;
         &::after {
-          background: #c4c4c4;
+          background: #bcbeca;
           mask-image: url("../../images/chevron-down.svg");
           mask-repeat: no-repeat;
           mask-size: 24px 24px;
