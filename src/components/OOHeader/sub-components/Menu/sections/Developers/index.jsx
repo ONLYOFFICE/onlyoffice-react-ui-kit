@@ -19,7 +19,6 @@ import clsx from "clsx";
 import "./Developers.scss";
 import { MenuItem } from "../../sub-components/MenuItem/index.jsx";
 import { MenuLink } from "../../sub-components/MenuLink/index.jsx";
-import { MenuLabel } from "../../sub-components/MenuLabel/index.jsx";
 
 const Developers = ({
   t,
@@ -42,7 +41,7 @@ const Developers = ({
     >
       <div className="oo-header-menu-mob-height">
         <div className="oo-header-menu-d-flex oo-header-menu-mob-flex-column">
-          <div className="oo-header-menu-item">
+          <div className="oo-header-menu-item oo-header-menu-item--with-border">
             <MenuLink
               id="oo-menu-link-why-docs-developer"
               className="oo-header-menu-mb-12 oo-header-menu-mob-mb-8"
@@ -81,41 +80,68 @@ const Developers = ({
             </MenuLink>
             <MenuLink
               id="oo-menu-link-white-label"
-              className="oo-header-menu-mb-12 oo-header-menu-mob-mb-16"
               href={getBaseUrl("/white-label")}
               variant="small"
               active={highlight?.linkId}
             >
               {t("WhiteLabel")}
             </MenuLink>
+          </div>
+          <div className="oo-header-menu-item">
             <MenuLink
-              id="oo-menu-link-developer-api-docs"
+              id="oo-menu-link-ai-native-developers"
               className="oo-header-menu-mb-12 oo-header-menu-mob-mb-8"
-              href="https://api.onlyoffice.com/"
-              target="_blank"
-              icon="pricing"
-              active={highlight?.linkId}
+              icon="ai-developer"
             >
-              {t("APIDocs")}
+              {t("ForAINativeDevelopers")}
             </MenuLink>
             <MenuLink
-              id="oo-menu-link-launch-demo"
-              className="oo-header-menu-mb-12 oo-header-menu-mob-mb-8"
-              href={getBaseUrl("/see-it-in-action?developer=edition")}
-              icon="launch-demo"
+              id="oo-menu-link-agent-skills"
+              className="oo-header-menu-mb-4"
+              href={getBaseUrl("/agent-skills")}
+              variant="small"
               active={highlight?.linkId}
             >
-              {t("LaunchDemo")}
+              {t("DeveloperSkills")}
             </MenuLink>
             <MenuLink
-              id="oo-menu-link-developer-get-it-now"
-              href={getBaseUrl("/download#for-developers")}
-              icon="get-in-now"
+              id="oo-menu-link-mcp-server"
+              href={getBaseUrl("/mcp-server")}
+              variant="small"
               active={highlight?.linkId}
             >
-              {t("GetItNow")}
+              {t("MCPServer")}
             </MenuLink>
           </div>
+        </div>
+        <div className="oo-header-menu-bottom oo-header-menu-bottom--start">
+          <MenuLink
+            id="oo-menu-link-developer-api-docs"
+            className="oo-header-menu-mob-mb-8"
+            href="https://api.onlyoffice.com/"
+            target="_blank"
+            icon="pricing"
+            active={highlight?.linkId}
+          >
+            {t("APIDocs")}
+          </MenuLink>
+          <MenuLink
+            id="oo-menu-link-launch-demo"
+            className="oo-header-menu-mob-mb-8"
+            href={getBaseUrl("/see-it-in-action?developer=edition")}
+            icon="launch-demo"
+            active={highlight?.linkId}
+          >
+            {t("LaunchDemo")}
+          </MenuLink>
+          <MenuLink
+            id="oo-menu-link-developer-get-it-now"
+            href={getBaseUrl("/download#for-developers")}
+            icon="get-in-now"
+            active={highlight?.linkId}
+          >
+            {t("GetItNow")}
+          </MenuLink>
         </div>
       </div>
     </MenuItem>
