@@ -182,15 +182,6 @@ const OOFooter = ({
             <FooterItem theme={theme} locale={locale} heading={t("Solutions")}>
               <Link
                 className="oo-footer-link"
-                href={getBaseUrl("/docs-enterprise")}
-              >
-                {t("SolutionsEnterprise")}
-              </Link>
-              <Link className="oo-footer-link" href={getBaseUrl("/education")}>
-                {t("SolutionsEducation")}
-              </Link>
-              <Link
-                className="oo-footer-link"
                 href={getBaseUrl("/for-research")}
               >
                 {t("SolutionsResearch")}
@@ -201,8 +192,14 @@ const OOFooter = ({
               >
                 {t("SolutionsGovernment")}
               </Link>
-              <Link className="oo-footer-link" href={getBaseUrl("/healthcare")}>
-                {t("SolutionsHealthcare")}
+              <Link className="oo-footer-link" href={getBaseUrl("/education")}>
+                {t("SolutionsEducation")}
+              </Link>
+              <Link
+                className="oo-footer-link"
+                href={getBaseUrl("/office-for-students")}
+              >
+                {t("ForStudents")}
               </Link>
               <Link
                 className="oo-footer-link"
@@ -210,14 +207,44 @@ const OOFooter = ({
               >
                 {t("SolutionsSmallBusiness")}
               </Link>
+              <Link className="oo-footer-link" href={getBaseUrl("/home-use")}>
+                {t("SolutionsHomeUse")}
+              </Link>
               <Link
                 className="oo-footer-link"
                 href={getBaseUrl("/nonprofit-organizations")}
               >
                 {t("SolutionsNonprofits")}
               </Link>
-              <Link className="oo-footer-link" href={getBaseUrl("/home-use")}>
-                {t("SolutionsHomeUse")}
+              <Link className="oo-footer-link" href={getBaseUrl("/for-legal")}>
+                {t("SolutionsLegal")}
+              </Link>
+              <Link
+                className="oo-footer-link"
+                href={getBaseUrl("/for-financial")}
+              >
+                {t("SolutionsFinancial")}
+              </Link>
+              <Link className="oo-footer-link" href={getBaseUrl("/healthcare")}>
+                {t("SolutionsHealthcare")}
+              </Link>
+              <Link
+                className="oo-footer-link"
+                href={getBaseUrl("/hosting-providers")}
+              >
+                {t("SolutionsHostingProviders")}
+              </Link>
+              <Link
+                className="oo-footer-link"
+                href={getBaseUrl("/docs-enterprise")}
+              >
+                {t("SolutionsEnterprise")}
+              </Link>
+              <Link
+                className="oo-footer-link"
+                href={getBaseUrl("/for-semiconductor-industry")}
+              >
+                {t("SolutionsSemiconductor")}
               </Link>
             </FooterItem>
           </div>
