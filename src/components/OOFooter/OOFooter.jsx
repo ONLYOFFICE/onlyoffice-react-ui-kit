@@ -191,7 +191,7 @@ const OOFooter = ({
               </Link>
               <Link
                 className="oo-footer-link"
-                href={getBaseUrl("/for-financial")}
+                href={getBaseUrl("/for-finance")}
               >
                 {t("SolutionsFinancial")}
               </Link>
@@ -230,7 +230,7 @@ const OOFooter = ({
               </Link>
               <Link
                 className="oo-footer-link"
-                href={getBaseUrl("/for-semiconductor-industry")}
+                href={getBaseUrl("/for-semiconductors")}
               >
                 {t("SolutionsSemiconductor")}
               </Link>
