@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.43.0
+
+- header → Menu → Developers
+  - Add 'For AI-native developers' column: Developer skills (/agent-skills), MCP server (/mcp-server)
+  - API Docs, Launch demo, Get it now moved to the bottom row
+- footer → Solutions
+  - Add Finance (/for-finance), Hosting providers (/hosting-providers), Legal (/for-legal), Semiconductors (/for-semiconductors)
+  - Sort links alphabetically
+- header, footer: dark theme colors aligned with design
+  - header: menu items, Log in, search, phone and language icons #bcbeca, white on hover; menu item hover underline white (was blue)
+  - footer: links #bcbeca, headings #e7e8ee, copyright #a6a8b8; app, call and social buttons rgba(58, 60, 73, 0.5), 0.8 on hover
+
 ## 1.42.0
 
 - advent-announce
