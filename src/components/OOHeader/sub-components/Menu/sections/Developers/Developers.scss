@@ -16,6 +16,12 @@
 
 .oo-menu-item--developers {
   &.ar {
+    // In RTL the first column stands on the right: its divider goes left
+    .oo-header-menu-item--with-border::after {
+      right: initial;
+      left: 0;
+    }
+
     .oo-menu-item-wrapper {
       @media screen and (max-width: 1300px) {
         left: initial;
@@ -40,16 +46,9 @@
     }
   }
 
-  .oo-header-menu-item {
-    width: max-content;
-    max-width: 312px;
-    min-width: 264px;
-
-    @media screen and (max-width: 1023px) {
-      width: 100%;
-      min-width: 100%;
-      max-width: 100%;
-    }
+  // The mockup steps the small links 25px apart: 21px lines and the 4px gap
+  .oo-menu-link--variant-small {
+    line-height: 21px;
   }
 
   @media screen and (max-width: 1300px) {

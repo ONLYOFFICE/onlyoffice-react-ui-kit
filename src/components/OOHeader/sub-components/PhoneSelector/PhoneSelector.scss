@@ -49,12 +49,13 @@
   }
   &.oo-phone-selector-btn--theme-dark {
     svg path {
-      fill: #ccdbfb;
+      fill: #bcbeca;
     }
 
+    &:hover,
     &.oo-phone-selector-btn--open {
       svg path {
-        fill: #ccdbfb;
+        fill: #ffffff;
       }
     }
   }

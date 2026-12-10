@@ -73,7 +73,18 @@
   }
 
   &.oo-menu-item-btn--theme-dark {
-    color: #ccdbfb;
+    color: #bcbeca;
+
+    // Dark bar: hover is white with a white underline, not the blue one
+    &:hover {
+      @media screen and (min-width: 1024px) {
+        color: #ffffff;
+
+        &::before {
+          border-bottom-color: #ffffff;
+        }
+      }
+    }
 
     &.oo-menu-item-btn--open,
     &.oo-menu-item-btn--active {
