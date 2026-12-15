@@ -421,16 +421,6 @@
   }
 
   span {
-    &:first-child {
-      @media screen and (max-width: 1024px) {
-        margin-right: 3px;
-      }
-
-      @media screen and (max-width: 600px) {
-        margin-right: initial;
-      }
-    }
-
     &:not(:last-child) {
       margin-bottom: 6px;
 

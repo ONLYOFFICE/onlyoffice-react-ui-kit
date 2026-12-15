@@ -515,7 +515,7 @@ const OOFooter = ({
                 © Ascensio System SIA 2009-{new Date().getFullYear()}
                 {locale === "zh" || locale === "zh-hans" || locale === "ja"
                   ? "。"
-                  : "."}
+                  : ". "}
               </span>
               <span>{t("AllRightsReserved")}</span>
             </div>

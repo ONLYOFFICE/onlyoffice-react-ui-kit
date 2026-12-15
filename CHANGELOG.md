@@ -6,6 +6,7 @@
 - header → Menu → Products, footer → Features: eBook links lead to /ebook (was /e-book)
 - footer
   - Get free apps: links lead to the section of their system: /download-desktop#windows, #linux, #macos, #android, #ios
+  - Copyright: add the missing space before 'All rights reserved'
 
 ## 1.43.0
 
