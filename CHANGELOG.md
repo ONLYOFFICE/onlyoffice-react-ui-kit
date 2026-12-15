@@ -4,6 +4,8 @@
 
 - advent-announce, header → Menu → Resources: 'Meet ONLYOFFICE Docs 10.0': 35 => 40+ fixed vulnerabilities (all locales)
 - header → Menu → Products, footer → Features: eBook links lead to /ebook (was /e-book)
+- footer
+  - Get free apps: links lead to the section of their system: /download-desktop#windows, #linux, #macos, #android, #ios
 
 ## 1.43.0
 

@@ -81,7 +81,7 @@ const OOFooter = ({
                 "oo-footer-apps-item oo-footer-apps-item--windows",
                 isDark && "oo-footer-apps-item--theme-dark",
               )}
-              href={getBaseUrl("/download-desktop")}
+              href={getBaseUrl("/download-desktop#windows")}
             >
               {t("ForWindows")}
             </Link>
@@ -90,7 +90,7 @@ const OOFooter = ({
                 "oo-footer-apps-item oo-footer-apps-item--linux",
                 isDark && "oo-footer-apps-item--theme-dark",
               )}
-              href={getBaseUrl("/download-desktop")}
+              href={getBaseUrl("/download-desktop#linux")}
             >
               {t("ForLinux")}
             </Link>
@@ -99,7 +99,7 @@ const OOFooter = ({
                 "oo-footer-apps-item oo-footer-apps-item--macos",
                 isDark && "oo-footer-apps-item--theme-dark",
               )}
-              href={getBaseUrl("/download-desktop")}
+              href={getBaseUrl("/download-desktop#macos")}
             >
               {t("ForMacOS")}
             </Link>
@@ -108,7 +108,7 @@ const OOFooter = ({
                 "oo-footer-apps-item oo-footer-apps-item--android",
                 isDark && "oo-footer-apps-item--theme-dark",
               )}
-              href={getBaseUrl("/download-desktop#mobile")}
+              href={getBaseUrl("/download-desktop#android")}
             >
               {t("ForAndroid")}
             </Link>
@@ -117,7 +117,7 @@ const OOFooter = ({
                 "oo-footer-apps-item oo-footer-apps-item--ios",
                 isDark && "oo-footer-apps-item--theme-dark",
               )}
-              href={getBaseUrl("/download-desktop#mobile")}
+              href={getBaseUrl("/download-desktop#ios")}
             >
               {t("ForIOS")}
             </Link>
