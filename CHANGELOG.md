@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.44.1
+
+- advent-announce, header → Menu → Resources: 'Meet ONLYOFFICE Docs 10.0': 35 => 40+ fixed vulnerabilities (all locales)
+
 ## 1.43.0
 
 - header → Menu → Developers
