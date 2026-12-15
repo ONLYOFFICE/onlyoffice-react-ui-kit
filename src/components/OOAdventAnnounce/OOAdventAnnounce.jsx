@@ -104,8 +104,8 @@ const OOAdventAnnounce = ({ locale, theme, closable = false, onClose }) => {
             aria-label={t("AdventAnnounceClose")}
             onClick={close}
           >
-            <svg width="16" height="16" viewBox="0 0 12 12" aria-hidden="true">
-              <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" strokeWidth="1.125" strokeLinecap="round" />
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
+              <path d="M1 1l8 8M9 1L1 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </button>
           <script dangerouslySetInnerHTML={{ __html: HIDE_IF_CLOSED }} />
