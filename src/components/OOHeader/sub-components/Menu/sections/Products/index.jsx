@@ -209,7 +209,7 @@ const Products = ({
             <MenuLink
               id="oo-menu-link-docs-e-book-creator"
               className="oo-header-menu-mb-4 oo-header-menu-mob-mb-12"
-              href={getBaseUrl("/e-book")}
+              href={getBaseUrl("/ebook")}
               icon="e-book-creator"
               variant="small"
               active={highlight?.linkId}

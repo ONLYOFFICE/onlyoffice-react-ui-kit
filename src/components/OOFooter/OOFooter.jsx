@@ -152,7 +152,7 @@ const OOFooter = ({
               <Link className="oo-footer-link" href={getBaseUrl("/pdf-editor")}>
                 {t("PDFEditing")}
               </Link>
-              <Link className="oo-footer-link" href={getBaseUrl("/e-book")}>
+              <Link className="oo-footer-link" href={getBaseUrl("/ebook")}>
                 {t("EbookCreation")}
               </Link>
               <Link
