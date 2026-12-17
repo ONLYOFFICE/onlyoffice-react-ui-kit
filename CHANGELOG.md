@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.44.0
+
+- advent-announce: close button in the line's chevron colour (#7a7d94, #bcbeca in dark theme), transparent with a light background on hover (was a dark circle); icon 10×10 to match the chevron
+- footer: fix French typo in 'Get free apps' (applications)
+
 ## 1.43.0
 
 - header → Menu → Developers
