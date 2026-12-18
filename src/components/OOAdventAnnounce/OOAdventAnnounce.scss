@@ -231,24 +231,35 @@
   margin: 0;
   padding: 0;
   border: none;
-  // Round and dark, so it reads over whatever artwork the campaign puts at the edge.
   border-radius: 50%;
-  background-color: rgba(0, 0, 0, 0.55);
-  color: #ffffff;
-  opacity: 0.85;
+  // The line's chevron colour: never louder than the announcement it closes.
+  background-color: transparent;
+  color: #7a7d94;
   cursor: pointer;
   transform: translateY(-50%);
-  transition: opacity 0.2s, background-color 0.2s;
+  transition: color 0.2s, background-color 0.2s;
 
   &:hover {
-    opacity: 1;
-    background-color: rgba(0, 0, 0, 0.8);
+    color: #585a6d;
+    background-color: rgba(122, 125, 148, 0.12);
   }
 
   &:focus-visible {
-    opacity: 1;
-    outline: 2px solid #ffffff;
+    outline: 2px solid #7a7d94;
     outline-offset: -2px;
+  }
+
+  .oo-advent-announce-wrapper--theme-dark + & {
+    color: #bcbeca;
+
+    &:hover {
+      color: #e7e8ee;
+      background-color: rgba(188, 190, 202, 0.16);
+    }
+
+    &:focus-visible {
+      outline-color: #bcbeca;
+    }
   }
 
   @media screen and (max-width: 592px) {
