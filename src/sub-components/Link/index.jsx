@@ -15,7 +15,12 @@
  */
 
 import React from "react";
-import NextLink from "next/link";
+import NextLinkModule from "next/link";
+
+// The bundle is CommonJS and reads next/link with require(). Next returns the
+// component itself; a bundler that serves next/link as an ES module (Vite)
+// returns the module object, with the component in "default".
+const NextLink = NextLinkModule.default || NextLinkModule;
 
 const Link = ({ children, ...props }) => {
   return (
