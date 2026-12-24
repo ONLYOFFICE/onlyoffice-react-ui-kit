@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.45.1
+
+- header, footer: links render when the bundler serves next/link as an ES module (Storybook on Vite); no visible change on a Next.js site
+
 ## 1.45.0
 
 - footer (zh, zh-hans): WeChat and WeChat Channels icons and QR codes in WebP, 1480 KB → 32 KB together (the WeChat Channels icon 1389 KB → 4 KB: 1024 px → 96 px, drawn at 24 px); no visible change
