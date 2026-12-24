@@ -2,6 +2,7 @@
 
 ## 1.45.0
 
+- advent-announce, header → Menu → Resources → Blog: '35 fixed vulnerabilities' => '40+ fixed vulnerabilities' in all languages; text translated into cs, el, hi, hy, nl (was in English)
 - footer (zh, zh-hans): WeChat and WeChat Channels icons and QR codes in WebP, 1480 KB → 32 KB together (the WeChat Channels icon 1389 KB → 4 KB: 1024 px → 96 px, drawn at 24 px); no visible change
 - footer (zh, zh-hans) → WeChat QR code: the caption fits in two lines and no longer covers the code
 - header → Menu: lighter pictures, no visible change: Partners → Events 2131 KB → 10 KB (events.webp), Resources → Blog 303 KB → 21 KB (menu-blog-1.webp), icon sprite 546 KB → 284 KB (222 KB → 69 KB gzipped)
