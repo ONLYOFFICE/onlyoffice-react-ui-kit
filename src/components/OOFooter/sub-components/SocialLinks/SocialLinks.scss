@@ -298,11 +298,11 @@
 }
 
 .oo-footer-wdgt-wechat {
-  background-image: url("../../images/social-wechat.png");
+  background-image: url("../../images/social-wechat.webp");
 }
 
 .oo-footer-wdgt-wechat-video {
-  background-image: url("../../images/social-wechat-video.png");
+  background-image: url("../../images/social-wechat-video.webp");
 }
 
 .oo-footer-popup-qr-code {
@@ -335,7 +335,10 @@
   &.oo-footer-popup-qr-code--wechat {
     top: -270px;
     height: 258px;
-    background-image: url("../../images/qrcode-for-wechat.jpg");
+    // The two caption lines end at 56px; the 200px QR code starts at 58px.
+    padding: 20px 10px;
+    line-height: 18px;
+    background-image: url("../../images/qrcode-for-wechat.webp");
 
     @media screen and (max-width: 758px) {
       left: initial;
@@ -376,7 +379,7 @@
   &.oo-footer-popup-qr-code--wechat-video {
     top: -230px;
     height: 218px;
-    background-image: url("../../images/qrcode-for-wechat-video.jpg");
+    background-image: url("../../images/qrcode-for-wechat-video.webp");
 
     @media screen and (max-width: 830px) {
       left: initial;
