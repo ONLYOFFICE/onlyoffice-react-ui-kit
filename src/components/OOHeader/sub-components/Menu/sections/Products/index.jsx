@@ -28,6 +28,7 @@ const Products = ({
   t,
   locale,
   getBaseUrl,
+  baseUrl = "",
   theme,
   highlight,
   registerCloseMenu,
@@ -386,7 +387,8 @@ const Products = ({
             <MenuLink
               id="oo-menu-link-other-editors-all-connectors"
               className="oo-header-menu-mb-4"
-              href={getBaseUrl("/all-connectors")}
+              href={`${baseUrl}${getLink("all-connectors", locale)}`}
+              locale={false}
               icon="connectors"
               active={highlight?.linkId}
             >
@@ -448,7 +450,8 @@ const Products = ({
               />
               <MenuLink
                 id="oo-menu-link-other-editors-see-more"
-                href={getBaseUrl("/all-connectors", locale)}
+                href={`${baseUrl}${getLink("all-connectors", locale)}`}
+                locale={false}
                 icon="see-more"
                 variant="icon"
               />

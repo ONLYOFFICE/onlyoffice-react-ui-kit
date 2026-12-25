@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.46.0
+
+- header → Menu → Products: 'Connectors' and 'See more' link to /all-connectors with the language after the path (/all-connectors/fr; zh-hans → /zh, pt-br → /pt; vi, el, hi, hy → no language)
+
 ## 1.45.1
 
 - header, footer: links render when the bundler serves next/link as an ES module (Storybook on Vite); no visible change on a Next.js site

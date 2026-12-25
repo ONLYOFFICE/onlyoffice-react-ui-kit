@@ -1,4 +1,16 @@
 const links = {
+  "all-connectors": {
+    base: "/all-connectors",
+    paths: {
+      en: "",
+      vi: "",
+      el: "",
+      hi: "",
+      hy: "",
+      "zh-hans": "/zh",
+      "pt-br": "/pt",
+    },
+  },
   blog: {
     base: `https://www.onlyoffice.com/blog`,
     paths: {

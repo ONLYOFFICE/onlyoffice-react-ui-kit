@@ -28,6 +28,7 @@ const Menu = ({
   t,
   locale,
   getBaseUrl,
+  baseUrl = "",
   theme,
   highlight,
   registerCloseMenu,
@@ -39,6 +40,7 @@ const Menu = ({
         t={t}
         locale={locale}
         getBaseUrl={getBaseUrl}
+        baseUrl={baseUrl}
         theme={theme}
         highlight={highlight}
         registerCloseMenu={registerCloseMenu}

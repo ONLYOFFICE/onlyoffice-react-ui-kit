@@ -202,6 +202,7 @@ const OOHeader = ({
               t={t}
               locale={locale}
               getBaseUrl={getBaseUrl}
+              baseUrl={base?.url || ""}
               theme={theme}
               highlight={highlight}
               registerCloseMenu={registerCloseMenu}
